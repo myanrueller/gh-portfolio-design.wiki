@@ -1,0 +1,1 @@
+Included here are small programming exercises to demonstrate different skills in C++.
